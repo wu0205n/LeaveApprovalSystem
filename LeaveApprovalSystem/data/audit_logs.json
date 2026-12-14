@@ -1,0 +1,42 @@
+[
+  {
+    "log_id": "LOG001",
+    "leave_id": "LV2026001",
+    "actor_id": "E001",
+    "action": "送出申請",
+    "comment": "申請 0.5 天特休",
+    "timestamp": "2026-12-14 08:30:00"
+  },
+  {
+    "log_id": "LOG002",
+    "leave_id": "LV2026002",
+    "actor_id": "E001",
+    "action": "送出申請",
+    "comment": "申請 3 天病假，需兩關簽核",
+    "timestamp": "2026-12-14 08:35:00"
+  },
+  {
+    "log_id": "LOG003",
+    "leave_id": "LV2026003",
+    "actor_id": "E001",
+    "action": "送出申請",
+    "comment": "申請 2.0 天事假，簽核路徑：['E002', 'E003']",
+    "timestamp": "2026-12-14 08:48:15"
+  },
+  {
+    "log_id": "LOG004",
+    "leave_id": "LV2026003",
+    "actor_id": "E002",
+    "action": "核准",
+    "comment": "直屬主管同意，轉交部門主管複核",
+    "timestamp": "2026-12-14 08:48:15"
+  },
+  {
+    "log_id": "LOG005",
+    "leave_id": "LV2026004",
+    "actor_id": "E001",
+    "action": "送出申請",
+    "comment": "申請 3.0 天事假，簽核路徑：['E002', 'E003']",
+    "timestamp": "2026-12-14 08:52:50"
+  }
+]
